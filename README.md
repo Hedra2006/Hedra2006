@@ -1,38 +1,47 @@
-# Hedra Kamal Nageb
+<img src="banner.svg" width="100%" alt="Hedra Kamal, Machine Learning Engineer" />
 
-Machine learning engineer building end-to-end predictive models, from raw data to a deployed app.
+<p>
+<a href="https://linkedin.com/in/hedrakamal">LinkedIn</a> · <a href="mailto:hedra.kamal2006@gmail.com">Email</a> · Luxor, Egypt · <b>Open to junior roles and freelance</b>
+</p>
 
-Computer Science and Artificial Intelligence student at Qena National University, class of 2028. GPA 3.6/4.0.
+### Selected work
 
-Currently: building medical imaging and document-understanding models, and learning how to ship them behind a real API.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### Skills
+**[Diabetes Risk Predictor →](https://github.com/Hedra2006/Ml_project_for_Diabetes_Predictor)**<br>
+Predicts diabetes risk from health data.<br>
+<sub><code>SVM</code> <code>PIMA</code> <code>Streamlit</code></sub>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+</td>
+<td width="50%" valign="top">
 
-### Projects
+**[Gaming Addiction Prediction →](https://github.com/Hedra2006/ML-model-for-Gaming-addiction)**<br>
+96% test accuracy on 250 records.<br>
+<sub><code>Logistic Regression</code> <code>scikit-learn</code></sub>
 
-[Diabetes Risk Predictor](https://github.com/Hedra2006/Ml_project_for_Diabetes_Predictor) — End-to-end web app that predicts diabetes risk from patient health data, covering preprocessing, model comparison and public deployment. SVM on the PIMA Indians dataset.
+</td>
+</tr>
+<tr>
+<td valign="top">
 
-[Gaming Addiction Prediction](https://github.com/Hedra2006/ML-model-for-Gaming-addiction) — Classifier that predicts addiction risk from 49 behavioural features, compared across Logistic Regression, SVM and other models, reaching 96% accuracy.
+**Brain MRI Classifier** · <sub>in progress</sub><br>
+Four-class tumour classification, tested on external data.<br>
+<sub><code>ResNet18</code> <code>7,013 images</code></sub>
 
-Brain MRI Classifier *(in progress)* — Four-class tumour classification over 7,013 MRI images with ResNet18, evaluated on an external set from other hospitals.
+</td>
+<td valign="top">
 
-Lab Report Reader *(in progress)* — OCR-to-LLM pipeline that turns a photographed blood test into a structured table, with a guard that rejects images that are not lab reports.
+**Lab Report Reader** · <sub>in progress</sub><br>
+Turns a blood test photo into a structured table.<br>
+<sub><code>OCR</code> <code>LLM</code></sub>
 
-### Certificates
+</td>
+</tr>
+</table>
 
-- Programming Using Python — NTI × ITIDA, 120 hours, top graduate award (99.5%)
-- Machine Learning Summer Training — NTI, 120 hours
-- Getting Started with Deep Learning — NVIDIA Deep Learning Institute
-- AI and Machine Learning Summer Camp — Sprints × Microsoft, 40 hours
+### Background
 
-### Contact
-
-[hedra.kamal2006@gmail.com](mailto:hedra.kamal2006@gmail.com) · [LinkedIn](https://linkedin.com/in/hedrakamal) · Luxor, Egypt
+Computing and AI at Qena National University (2024 – 2028), GPA 3.6/4.0<br>
+NTI Python, 99.5%, Top Graduate · NTI Machine Learning · NVIDIA Deep Learning
