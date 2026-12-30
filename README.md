@@ -1,47 +1,23 @@
-<img src="banner.svg" width="100%" alt="Hedra Kamal, Machine Learning Engineer" />
+<img src="assets/banner.svg" width="100%" alt="Hedra Kamal, Machine Learning Engineer" />
 
-<p>
-<a href="https://linkedin.com/in/hedrakamal">LinkedIn</a> · <a href="mailto:hedra.kamal2006@gmail.com">Email</a> · Luxor, Egypt · <b>Open to junior roles and freelance</b>
-</p>
+<p align="center"><a href="https://linkedin.com/in/hedrakamal"><img src="https://img.shields.io/badge/LINKEDIN-0d1117?style=for-the-badge&logo=linkedin&logoColor=39ff88" alt="LinkedIn"/></a> <a href="mailto:hedra.kamal2006@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0d1117?style=for-the-badge&logo=gmail&logoColor=c77dff" alt="Email"/></a></p>
 
-### Selected work
+<img src="assets/h-about.svg" width="100%" alt="About me" />
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<img src="assets/about.svg" width="100%" alt="Computing and AI student, GPA 3.6, Luxor. Taught coding to 45 kids." />
 
-**[Diabetes Risk Predictor →](https://github.com/Hedra2006/Ml_project_for_Diabetes_Predictor)**<br>
-Predicts diabetes risk from health data.<br>
-<sub><code>SVM</code> <code>PIMA</code> <code>Streamlit</code></sub>
+<img src="assets/h-quests.svg" width="100%" alt="Projects" />
 
-</td>
-<td width="50%" valign="top">
+<p align="center"><a href="https://github.com/Hedra2006/Ml_project_for_Diabetes_Predictor"><img src="assets/p-diabetes.svg" width="32%" alt="Diabetes risk predictor" /></a> <a href="https://github.com/Hedra2006/ML-model-for-Gaming-addiction"><img src="assets/p-gaming.svg" width="32%" alt="Gaming addiction predictor" /></a> <img src="assets/p-coach.svg" width="32%" alt="Coach and trainee platform" /></p>
 
-**[Gaming Addiction Prediction →](https://github.com/Hedra2006/ML-model-for-Gaming-addiction)**<br>
-96% test accuracy on 250 records.<br>
-<sub><code>Logistic Regression</code> <code>scikit-learn</code></sub>
+<img src="assets/h-skills.svg" width="100%" alt="Skills" />
 
-</td>
-</tr>
-<tr>
-<td valign="top">
+<img src="assets/skills.svg" width="100%" alt="Python, C++, JavaScript, scikit-learn, pandas, NumPy, Streamlit, Git, Jupyter" />
 
-**Brain MRI Classifier** · <sub>in progress</sub><br>
-Four-class tumour classification, tested on external data.<br>
-<sub><code>ResNet18</code> <code>7,013 images</code></sub>
+<img src="assets/h-how.svg" width="100%" alt="How I build" />
 
-</td>
-<td valign="top">
+<img src="assets/how.svg" width="100%" alt="Collect, clean, train, test, deploy" />
 
-**Lab Report Reader** · <sub>in progress</sub><br>
-Turns a blood test photo into a structured table.<br>
-<sub><code>OCR</code> <code>LLM</code></sub>
+<img src="assets/h-wins.svg" width="100%" alt="Achievements" />
 
-</td>
-</tr>
-</table>
-
-### Background
-
-Computing and AI at Qena National University (2024 – 2028), GPA 3.6/4.0<br>
-NTI Python, 99.5%, Top Graduate · NTI Machine Learning · NVIDIA Deep Learning
+<img src="assets/wins.svg" width="100%" alt="NTI Python 99.5%, NTI ML 93.5%, NVIDIA Deep Learning, Sprints x Microsoft camps" />
